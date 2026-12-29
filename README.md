@@ -1,105 +1,151 @@
 # 👋 Hi, I'm Tahira Ayaz
 
-### Aspiring Software Developer | Python • HTML • CSS • JavaScript
+### Aspiring Software Developer • Python Developer • Frontend Developer
 
-Learning programming, building practical projects, and documenting my journey in software development.
-
----
-
-## 👩‍💻 About Me
-
-- 🎓 Aspiring Software Engineer passionate about technology.
-- 🐍 Learning Python and strengthening programming fundamentals.
-- 🌐 Exploring Frontend Development.
-- 💡 Interested in problem-solving and building real-world applications.
-- 📚 Continuously learning through hands-on practice and projects.
+Passionate about learning programming, building practical projects, and exploring the world of software development.
 
 ---
 
-## 🚀 My Learning Journey
+# 👩‍💻 About Me
 
-I believe becoming a good developer is a continuous process of learning, experimenting, and building.
-
-My GitHub repositories document my progress, practice exercises, and projects as I develop my programming skills.
-
----
-
-## 🛠️ Tech Stack
-
-### 💻 Programming Languages
-- Python
-- JavaScript
-
-### 🌐 Frontend Development
-- HTML5
-- CSS3
-- JavaScript
-
-### ⚙️ Tools & Technologies
-- Git
-- GitHub
-- VS Code
+- 🎓 Aspiring Software Engineer with an interest in software development.
+- 🐍 Exploring Python and strengthening programming fundamentals.
+- 🌐 Learning Frontend Development with HTML, CSS, and JavaScript.
+- 💡 Interested in problem-solving and developing practical applications.
+- 📚 Continuously improving my skills through hands-on practice.
+- 🚀 Believe in learning by building and growing through consistency.
 
 ---
 
-## ⭐ Featured Repositories
+# 🚀 Current Mission
 
-### 🐍 Python Learning Journey
+My current focus is to build a strong foundation in programming and software development.
 
-A structured repository documenting my Python learning experience, weekly practice exercises, programming concepts, and beginner-friendly projects.
+I'm working on improving my Python programming skills, exploring frontend technologies, and developing projects that help me turn theoretical knowledge into practical experience.
 
-**Topics covered:**
-- Variables and Data Types
+**My approach:**
+
+- Learn programming concepts from the fundamentals.
+- Practice consistently through coding exercises.
+- Build projects to strengthen problem-solving skills.
+- Document my progress and learning journey on GitHub.
+- Gradually move towards more advanced software development concepts.
+
+---
+
+# 🛠 Tech Stack
+
+## 💻 Programming Languages
+
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,html,css,js](https://skillicons.dev/icons?i=python,html,css,js)" />
+\</p>
+
+## 🌐 Frontend Development
+
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js](https://skillicons.dev/icons?i=html,css,js)" />
+\</p>
+
+## ⚙️ Tools & Technologies
+
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode](https://skillicons.dev/icons?i=git,github,vscode)" />
+\</p>
+
+---
+
+# ⭐ Featured Projects & Learning Repositories
+
+## 🐍 Python Learning Journey
+
+**Repository:** [MY-Python-Journey](https://github.com/tahira-ayaz-64/MY-Python-Journey)
+
+A structured journey through Python programming, covering fundamental concepts, practical exercises, weekly learning activities, and beginner-level projects.
+
+**Topics explored:**
+
+- Python Fundamentals
+- Variables & Data Types
 - Conditional Statements
-- Loops
+- Loops & Iterations
 - Functions
 - Object-Oriented Programming
 - File Handling
-- Practical Exercises
-
-🔗 [Explore MY-Python-Journey](https://github.com/tahira-ayaz-64/MY-Python-Journey)
+- Exception Handling
+- Practical Coding Exercises
 
 ---
 
-### 🌐 Frontend Development Journey
+## 🌐 Frontend Development Journey
 
-My hands-on journey into web development, exploring the fundamentals of building websites and learning frontend technologies.
+**Repository:** [MY-Frontend-Journey](https://github.com/tahira-ayaz-64/MY-Frontend-Journey)
 
-**Topics covered:**
-- HTML
-- CSS
+A hands-on journey into frontend development, exploring the fundamentals of creating websites and understanding how web technologies work together.
+
+**Topics explored:**
+
+- HTML5
+- CSS3
 - JavaScript
-- Web Development Practice
+- Web Development Fundamentals
+- Frontend Practice Exercises
 - Internship Tasks
 
-🔗 [Explore MY-Frontend-Journey](https://github.com/tahira-ayaz-64/MY-Frontend-Journey)
+---
+
+# 📚 Current Learning Roadmap
+
+My learning roadmap is focused on gradually developing the skills required to become a competent software developer.
+
+| Area                 | Focus                               |
+| -------------------- | ----------------------------------- |
+| Python               | Programming fundamentals & projects |
+| JavaScript           | Core concepts & DOM manipulation    |
+| HTML & CSS           | Responsive web development          |
+| Git & GitHub         | Version control & collaboration     |
+| Problem Solving      | Logical thinking & coding practice  |
+| Software Development | Building practical applications     |
 
 ---
 
-## 🎯 Current Learning Goals
+# 📈 GitHub Analytics
 
-- Strengthen Python programming fundamentals.
-- Improve JavaScript skills.
-- Learn responsive web development.
-- Build interactive frontend projects.
-- Understand Git and GitHub workflows.
-- Develop problem-solving skills.
-- Build and publish practical projects.
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=tahira-ayaz-64&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=tahira-ayaz-64\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="180" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=tahira-ayaz-64&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=tahira-ayaz-64\&layout=compact\&theme=tokyonight\&hide_border=true)" height="180" /> \</p>
+
+\<p align="center">
+&#x20; \<img src="[https://streak-stats.demolab.com?user=tahira-ayaz-64&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=tahira-ayaz-64\&theme=tokyonight\&hide_border=true)" />
+\</p>
 
 ---
 
-## 📈 GitHub Activity
+# 🎯 2026 Goals
 
-Always learning, practicing, and improving one commit at a time.
+- [ ] Strengthen Python programming fundamentals.
+- [ ] Improve JavaScript development skills.
+- [ ] Build responsive and interactive websites.
+- [ ] Develop more Python-based projects.
+- [ ] Improve problem-solving and logical thinking.
+- [ ] Learn database fundamentals and SQL.
+- [ ] Explore backend development.
+- [ ] Maintain consistency on GitHub.
+- [ ] Work towards becoming a skilled software developer.
 
 ---
 
-## 💡 My Philosophy
+# 🤝 Let's Connect
 
-"Every expert was once a beginner. Consistency, curiosity, and practice make the difference."
+\<p align="left">
+&#x20; \<a href="[https://github.com/tahira-ayaz-64](https://github.com/tahira-ayaz-64)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+&#x20; \</a>
+\</p>
 
 ---
 
-Thanks for visiting my profile! 🌱
+# 💡 Engineering Philosophy
 
-**Learning • Building • Growing**
+> "Great developers aren't built overnight. They are shaped by curiosity, consistency, problem-solving, and the willingness to learn something new every day."
+
+**Learning • Building • Improving • Growing** 🚀
+
